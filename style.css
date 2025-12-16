@@ -1,0 +1,79 @@
+                 body {
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* Tipo de fuente de la página */
+margin: 0; /* Elimina el margen por defecto del body */
+padding: 0; /* Elimina el padding por defecto del body */
+background: #7F7FD5;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+text-align: center; /* Centra el texto en el body */
+
+}
+tr{
+       padding: 10px; /*se aplica a todos los lados*/
+       border: 3px solid rgba(0, 255, 98, 0.473); 
+
+}
+td{
+       padding: 10px;
+border: 3px solid rgba(0, 255, 98, 0.473);
+
+}
+  h1{
+            color:rgb(237, 238, 243);
+               text-shadow: 0 0 6px #2109f591;
+            font-size:80px;
+        }
+        h2{
+            color:rgb(255, 255, 255);
+            text-shadow: 0 0 23px #000000;
+               font-size:60px; 
+        }
+        h3{
+               font-size:40px;
+               color:rgb(238, 217, 190);
+               text-shadow: 0 0 4px #0f48e6;
+        }
+p{
+           text-align:justify;
+           margin: 50px;
+              font-size:40px;   
+               font-family: 'satisfy';
+           color:rgb(0, 0, 0);
+           text-shadow: 0 0 3px rgb(255, 255, 255);      
+
+ }
+
+        nav{
+       background-color: #6ea0e0; /* Color de fondo del menú */
+        color: rgb(255, 255, 255); /* Color del texto del menú */
+        padding: 20px 0; /* Espaciado interno del menú */
+        font-size:25px;      
+
+        }
+        nav ul {
+    list-style: none; /* Elimina los puntos de la lista */
+    margin: 0; /* Elimina el margen de la lista */
+    padding: 0; /* Elimina el padding de la lista */
+}
+
+nav ul li {
+    display: inline; /* Muestra los elementos de la lista en línea */
+    margin: 0 15px; /* Espaciado entre elementos del menú */
+    
+}
+
+nav ul li a {
+    color: white; /* Color de los enlaces */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    font-weight: bold; /* Negrita en los enlaces */
+}
+table{
+    color: #141616;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* Tipo de fuente de la página */
+    border: 3px solid rgb(0, 180, 141);
+    background-color:rgb(145, 252, 229); 
+    text-align: center; 
+}
+#docentes{
+    background-color: palevioletred;
+}
